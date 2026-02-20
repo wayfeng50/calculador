@@ -1,0 +1,59 @@
+body {
+    background-color: #f0f2f5;
+   
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: sans-serif;padding-top: 100px;
+    padding: 150px
+
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Concepto: Título (Gris oscuro) */
+h2 { color: #333; }
+
+/* Concepto: Entrada (Azul) */
+input {
+    padding: 10px;
+    border: 2px solid #3498db;
+    border-radius: 6px;
+    outline: none;
+}
+
+/* Concepto: Acción (Verde) */
+button {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 12px 50px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover { background-color: #27ae60; 
+transform: scale(1.1);
+
+}
+
+/* Concepto: Resultado (Naranja) */
+.res-box {
+    margin-top: 20px;
+    font-size: 5rem;
+    color: #555;
+}
+
+#edad {
+    color: #e67e22;
+    font-size: 3rem;
+    font-weight: bold;
+}
