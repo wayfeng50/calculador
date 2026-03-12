@@ -4,18 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <input type="number" id="numeroa"> 
-    <input type="number" id="numerob">
-    <button onclick="sumar()">sumar</button>
-    <button onclick="restar()">restar</button>
-    <button onclick="multi()">multi</button>
-    <button onclick="divi()">divi</button>
+    <div>
+        <input type="number" id="numeroa"> 
+        <input type="number" id="numerob">
+    </div>
 
-    <p id="resultado">resultado:</p>
-    <script src = "script.js"></script>
+    <div>
+        <button onclick="sumar()">sumar</button>
+        <button onclick="restar()">restar</button>
+        <button onclick="multi()">multi</button>
+        <button onclick="divi()">divi</button>
+    </div>
+
+    <div class="result-container">
+        <span>RESULTADO FINAL</span>
+        <div id="resultado">0</div>
+        <div id="listaHistorial"></div>
+    </div>
 
 
+
+<script src="script.js" defer></script>
 </body>
 </html>

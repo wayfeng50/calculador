@@ -1,12 +1,12 @@
 body {
     background-color: #f0f2f5;
-   
+   display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
     margin: 0;
     font-family: sans-serif;padding-top: 100px;
-    padding: 150px
+    
 
 }
 
@@ -36,6 +36,7 @@ button {
     border: none;
     padding: 12px 50px;
     border-radius: 6px;
+    transition: 1s;
     cursor: pointer;
     font-weight: bold;
 }
@@ -50,10 +51,22 @@ transform: scale(1.1);
     margin-top: 20px;
     font-size: 5rem;
     color: #555;
+    border: none;
+    border-radius: 10px;
 }
 
 #edad {
     color: #e67e22;
     font-size: 3rem;
     font-weight: bold;
+}
+
+.conten{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 300px;
+    gap: 10px;
+    justify-content: center;
+    align-content: center;
 }
